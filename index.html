@@ -1,0 +1,1474 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOOD BOARD â Zarlor La Vy â MaÃ«va Fourez</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap');
+:root {
+--purple-deep: #1a0e2e;
+--purple-mid: #2d1b4e;
+--purple-soft: #4a2d6e;
+--gold: #c9a84c;
+--gold-light: #e8d5a0;
+--cream: #f5f0e8;
+--charcoal: #2a2a2a;
+--slate: #5a5a6a;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+font-family: 'Inter', sans-serif;
+background: var(--purple-deep);
+color: var(--cream);
+line-height: 1.6;
+}
+/* ===== COVER ===== */
+.cover {
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+background: linear-gradient(180deg, #0a0512 0%, var(--purple-deep) 40%, #1a1025 100%);
+padding: 60px 40px;
+position: relative;
+overflow: hidden;
+}
+.cover::before {
+content: '';
+position: absolute;
+top: 50%;
+left: 50%;
+width: 600px;
+height: 600px;
+background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%);
+transform: translate(-50%, -50%);
+border-radius: 50%;
+}
+.cover-label {
+font-family: 'Inter', sans-serif;
+font-weight: 300;
+font-size: 13px;
+letter-spacing: 6px;
+text-transform: uppercase;
+color: var(--gold);
+margin-bottom: 20px;
+opacity: 0.8;
+}
+.cover-title {
+font-family: 'Cormorant Garamond', serif;
+font-size: 72px;
+font-weight: 300;
+color: var(--cream);
+letter-spacing: 8px;
+margin-bottom: 8px;
+}
+.cover-subtitle {
+font-family: 'Cormorant Garamond', serif;
+font-size: 48px;
+font-weight: 300;
+font-style: italic;
+color: var(--gold);
+margin-bottom: 40px;
+}
+.cover-meta {
+font-size: 14px;
+font-weight: 300;
+color: rgba(245,240,232,0.5);
+letter-spacing: 3px;
+text-transform: uppercase;
+}
+.cover-line {
+width: 60px;
+height: 1px;
+background: var(--gold);
+margin: 30px auto;
+opacity: 0.4;
+}
+.cover-specs {
+display: flex;
+gap: 40px;
+margin-top: 40px;
+}
+.spec-item {
+text-align: center;
+}
+.spec-value {
+font-family: 'Cormorant Garamond', serif;
+font-size: 36px;
+font-weight: 600;
+color: var(--gold-light);
+}
+.spec-label {
+font-size: 11px;
+letter-spacing: 3px;
+text-transform: uppercase;
+color: rgba(245,240,232,0.4);
+margin-top: 4px;
+}
+/* ===== SECTIONS ===== */
+.section {
+padding: 80px 60px;
+max-width: 1200px;
+margin: 0 auto;
+}
+.section-header {
+text-align: center;
+margin-bottom: 60px;
+}
+.section-number {
+font-family: 'Cormorant Garamond', serif;
+font-size: 14px;
+letter-spacing: 4px;
+color: var(--gold);
+opacity: 0.6;
+text-transform: uppercase;
+}
+.section-title {
+font-family: 'Cormorant Garamond', serif;
+font-size: 42px;
+font-weight: 300;
+color: var(--cream);
+margin-top: 8px;
+letter-spacing: 2px;
+}
+.section-subtitle {
+font-family: 'Inter', sans-serif;
+font-size: 14px;
+font-weight: 300;
+color: rgba(245,240,232,0.5);
+margin-top: 12px;
+letter-spacing: 1px;
+}
+.divider {
+width: 40px;
+height: 1px;
+background: var(--gold);
+margin: 20px auto;
+opacity: 0.3;
+}
+/* ===== TIMELINE ===== */
+.timeline-container {
+background: rgba(255,255,255,0.03);
+border: 1px solid rgba(201,168,76,0.15);
+border-radius: 12px;
+padding: 40px;
+margin-bottom: 60px;
+}
+.timeline-bar {
+display: flex;
+height: 60px;
+border-radius: 8px;
+overflow: hidden;
+margin-bottom: 20px;
+position: relative;
+}
+.timeline-act {
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+font-size: 12px;
+font-weight: 500;
+letter-spacing: 2px;
+text-transform: uppercase;
+position: relative;
+}
+.timeline-act-1 {
+width: 30%;
+background: linear-gradient(135deg, #0a1628, #152040);
+}
+.timeline-act-2 {
+width: 35%;
+background: linear-gradient(135deg, #3d2510, #6b4420);
+}
+.timeline-act-3 {
+width: 35%;
+background: linear-gradient(135deg, #8a6520, #c9a84c);
+color: var(--purple-deep);
+}
+.timeline-details {
+display: flex;
+justify-content: space-between;
+font-size: 12px;
+color: rgba(245,240,232,0.4);
+}
+.timeline-info {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 24px;
+margin-top: 30px;
+}
+.timeline-card {
+background: rgba(255,255,255,0.03);
+border: 1px solid rgba(255,255,255,0.06);
+border-radius: 8px;
+padding: 20px;
+}
+.timeline-card h4 {
+font-family: 'Cormorant Garamond', serif;
+font-size: 18px;
+color: var(--gold-light);
+margin-bottom: 12px;
+}
+.timeline-card p {
+font-size: 13px;
+color: rgba(245,240,232,0.6);
+line-height: 1.6;
+}
+.timeline-card .tc-time {
+font-size: 22px;
+font-family: 'Cormorant Garamond', serif;
+color: var(--cream);
+font-weight: 600;
+margin-bottom: 4px;
+}
+.timeline-card .tc-bpm {
+font-size: 11px;
+color: var(--gold);
+letter-spacing: 2px;
+text-transform: uppercase;
+margin-bottom: 12px;
+}
+/* ===== PALETTE SECTION ===== */
+.palette-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 40px;
+margin-bottom: 40px;
+}
+.palette-act {
+background: rgba(255,255,255,0.02);
+border: 1px solid rgba(255,255,255,0.06);
+border-radius: 12px;
+overflow: hidden;
+}
+.palette-header {
+padding: 20px 24px 16px;
+}
+.palette-header h3 {
+font-family: 'Cormorant Garamond', serif;
+font-size: 22px;
+font-weight: 400;
+color: var(--cream);
+}
+.palette-header p {
+font-size: 12px;
+color: rgba(245,240,232,0.4);
+margin-top: 4px;
+letter-spacing: 1px;
+text-transform: uppercase;
+}
+.palette-colors {
+display: flex;
+height: 80px;
+}
+.palette-colors .swatch {
+flex: 1;
+position: relative;
+cursor: default;
+}
+.palette-colors .swatch .hex {
+position: absolute;
+bottom: 6px;
+left: 50%;
+transform: translateX(-50%);
+font-size: 9px;
+letter-spacing: 1px;
+color: rgba(255,255,255,0.7);
+text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+white-space: nowrap;
+}
+.palette-desc {
+padding: 16px 24px 20px;
+font-size: 13px;
+color: rgba(245,240,232,0.55);
+line-height: 1.6;
+}
+/* ===== GRADIENT BAR ===== */
+.gradient-section {
+margin: 50px 0;
+text-align: center;
+}
+.gradient-label {
+font-size: 12px;
+letter-spacing: 3px;
+text-transform: uppercase;
+color: var(--gold);
+opacity: 0.5;
+margin-bottom: 16px;
+}
+.gradient-bar {
+height: 40px;
+border-radius: 20px;
+background: linear-gradient(90deg,
+#0a1628 0%, #101d35 10%, #152040 20%,
+#1e2a3d 30%, #3d2510 38%, #5a3818 45%,
+#6b4420 52%, #8a5a25 60%,
+#a07030 68%, #b8882e 75%, #c9a84c 82%,
+#d4b86a 90%, #e8d5a0 100%);
+box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+.gradient-markers {
+display: flex;
+justify-content: space-between;
+padding: 8px 20px 0;
+font-size: 11px;
+color: rgba(245,240,232,0.35);
+}
+/* ===== MOOD CARDS ===== */
+.mood-act {
+margin-bottom: 80px;
+}
+.mood-act-header {
+display: flex;
+align-items: center;
+gap: 20px;
+margin-bottom: 40px;
+padding-bottom: 20px;
+border-bottom: 1px solid rgba(201,168,76,0.12);
+}
+.mood-act-num {
+font-family: 'Cormorant Garamond', serif;
+font-size: 64px;
+font-weight: 300;
+color: var(--gold);
+opacity: 0.3;
+line-height: 1;
+}
+.mood-act-info h3 {
+font-family: 'Cormorant Garamond', serif;
+font-size: 32px;
+font-weight: 400;
+color: var(--cream);
+}
+.mood-act-info p {
+font-size: 13px;
+color: rgba(245,240,232,0.4);
+margin-top: 4px;
+}
+.mood-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 24px;
+}
+.mood-card {
+border-radius: 12px;
+padding: 28px;
+position: relative;
+overflow: hidden;
+}
+.mood-card::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+border: 1px solid rgba(255,255,255,0.06);
+border-radius: 12px;
+pointer-events: none;
+}
+.mood-card h4 {
+font-family: 'Cormorant Garamond', serif;
+font-size: 20px;
+font-weight: 400;
+margin-bottom: 4px;
+}
+.mood-card .card-tag {
+font-size: 10px;
+letter-spacing: 2px;
+text-transform: uppercase;
+opacity: 0.5;
+margin-bottom: 14px;
+}
+.mood-card p {
+font-size: 13px;
+line-height: 1.7;
+opacity: 0.75;
+}
+.mood-card.dark { background: rgba(10,22,40,0.6); color: #a8b8d0; }
+.mood-card.dark h4 { color: #c8d8f0; }
+.mood-card.warm { background: rgba(61,37,16,0.5); color: #d4a870; }
+.mood-card.warm h4 { color: #e8c88a; }
+.mood-card.golden { background: rgba(201,168,76,0.12); color: #d4c090; }
+.mood-card.golden h4 { color: var(--gold-light); }
+.mood-card.full-width {
+grid-column: 1 / -1;
+}
+/* ===== SHOT LIST ===== */
+.shot-table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+}
+.shot-table th {
+font-size: 10px;
+letter-spacing: 2px;
+text-transform: uppercase;
+color: var(--gold);
+opacity: 0.5;
+text-align: left;
+padding: 12px 16px;
+border-bottom: 1px solid rgba(201,168,76,0.15);
+}
+.shot-table td {
+font-size: 13px;
+color: rgba(245,240,232,0.65);
+padding: 14px 16px;
+border-bottom: 1px solid rgba(255,255,255,0.04);
+vertical-align: top;
+}
+.shot-table tr:hover td {
+background: rgba(255,255,255,0.02);
+}
+.shot-table .plan-num {
+font-family: 'Cormorant Garamond', serif;
+font-size: 18px;
+color: var(--gold-light);
+font-weight: 600;
+width: 50px;
+}
+.shot-table .tc {
+font-family: 'Inter', monospace;
+font-size: 12px;
+color: var(--gold);
+opacity: 0.6;
+white-space: nowrap;
+}
+.shot-table .type {
+font-size: 11px;
+padding: 3px 8px;
+border-radius: 4px;
+display: inline-block;
+white-space: nowrap;
+}
+.type-drone { background: rgba(100,180,255,0.15); color: #80b8ff; }
+.type-fixe { background: rgba(180,180,180,0.12); color: #b0b0b0; }
+.type-travel { background: rgba(201,168,76,0.15); color: var(--gold-light); }
+.type-gros { background: rgba(200,100,100,0.15); color: #e0a0a0; }
+.type-moyen { background: rgba(100,200,150,0.15); color: #a0d8b0; }
+/* ===== WARDROBE ===== */
+.wardrobe-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 30px;
+margin-top: 30px;
+}
+.wardrobe-item {
+background: rgba(255,255,255,0.02);
+border: 1px solid rgba(255,255,255,0.06);
+border-radius: 12px;
+overflow: hidden;
+}
+.wardrobe-swatch {
+height: 120px;
+position: relative;
+}
+.wardrobe-swatch .label-overlay {
+position: absolute;
+bottom: 12px;
+left: 16px;
+font-size: 11px;
+letter-spacing: 2px;
+text-transform: uppercase;
+color: rgba(255,255,255,0.7);
+text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+}
+.wardrobe-desc {
+padding: 20px 24px;
+}
+.wardrobe-desc h4 {
+font-family: 'Cormorant Garamond', serif;
+font-size: 20px;
+color: var(--cream);
+margin-bottom: 10px;
+}
+.wardrobe-desc p {
+font-size: 13px;
+color: rgba(245,240,232,0.55);
+line-height: 1.6;
+}
+/* ===== TEXTURE GRID ===== */
+.texture-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+margin-top: 30px;
+}
+.texture-card {
+height: 160px;
+border-radius: 10px;
+display: flex;
+align-items: flex-end;
+padding: 16px;
+position: relative;
+overflow: hidden;
+}
+.texture-card .tex-label {
+font-size: 12px;
+font-weight: 500;
+letter-spacing: 1px;
+color: white;
+text-shadow: 0 1px 4px rgba(0,0,0,0.6);
+z-index: 1;
+}
+.texture-card .tex-sub {
+font-size: 10px;
+color: rgba(255,255,255,0.6);
+text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+margin-top: 2px;
+}
+/* ===== REFERENCES ===== */
+.ref-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 24px;
+margin-top: 30px;
+}
+.ref-card {
+background: rgba(255,255,255,0.03);
+border: 1px solid rgba(255,255,255,0.06);
+border-radius: 10px;
+padding: 24px;
+}
+.ref-card h4 {
+font-family: 'Cormorant Garamond', serif;
+font-size: 18px;
+color: var(--gold-light);
+margin-bottom: 6px;
+}
+.ref-card .ref-type {
+font-size: 10px;
+letter-spacing: 2px;
+text-transform: uppercase;
+color: var(--gold);
+opacity: 0.4;
+margin-bottom: 12px;
+}
+.ref-card p {
+font-size: 13px;
+color: rgba(245,240,232,0.55);
+line-height: 1.6;
+}
+/* ===== CAMERA SPECS ===== */
+.camera-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 20px;
+margin-top: 30px;
+}
+.cam-card {
+background: rgba(255,255,255,0.03);
+border: 1px solid rgba(255,255,255,0.06);
+border-radius: 10px;
+padding: 20px;
+text-align: center;
+}
+.cam-card .cam-icon {
+font-size: 28px;
+margin-bottom: 10px;
+opacity: 0.6;
+}
+.cam-card h5 {
+font-family: 'Cormorant Garamond', serif;
+font-size: 16px;
+color: var(--cream);
+margin-bottom: 8px;
+}
+.cam-card p {
+font-size: 12px;
+color: rgba(245,240,232,0.45);
+line-height: 1.5;
+}
+/* ===== POST-PROD ===== */
+.postprod-cards {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 24px;
+margin-top: 30px;
+}
+.pp-card {
+border-radius: 12px;
+padding: 24px;
+border: 1px solid rgba(255,255,255,0.06);
+}
+.pp-card h4 {
+font-family: 'Cormorant Garamond', serif;
+font-size: 18px;
+color: var(--gold-light);
+margin-bottom: 12px;
+}
+.pp-card p {
+font-size: 13px;
+color: rgba(245,240,232,0.55);
+line-height: 1.7;
+}
+.pp-gradient {
+height: 8px;
+border-radius: 4px;
+margin-bottom: 16px;
+}
+/* ===== FOOTER ===== */
+.footer {
+text-align: center;
+padding: 60px 40px;
+border-top: 1px solid rgba(201,168,76,0.1);
+margin-top: 40px;
+}
+.footer p {
+font-size: 12px;
+color: rgba(245,240,232,0.25);
+letter-spacing: 2px;
+text-transform: uppercase;
+}
+/* ===== PAROLES SYNC ===== */
+.lyrics-sync {
+margin-top: 40px;
+}
+.lyrics-line {
+display: grid;
+grid-template-columns: 80px 1fr 100px;
+gap: 16px;
+padding: 10px 0;
+border-bottom: 1px solid rgba(255,255,255,0.03);
+align-items: center;
+}
+.lyrics-line .ly-tc {
+font-family: 'Inter', monospace;
+font-size: 11px;
+color: var(--gold);
+opacity: 0.5;
+}
+.lyrics-line .ly-text {
+font-family: 'Cormorant Garamond', serif;
+font-size: 18px;
+font-style: italic;
+color: rgba(245,240,232,0.7);
+}
+.lyrics-line .ly-action {
+font-size: 11px;
+color: rgba(245,240,232,0.35);
+text-align: right;
+}
+.lyrics-section-label {
+font-size: 11px;
+letter-spacing: 3px;
+text-transform: uppercase;
+color: var(--gold);
+opacity: 0.4;
+padding: 20px 0 8px;
+}
+/* ===== CUE SHEET ===== */
+.cue-emotion {
+display: flex;
+align-items: center;
+gap: 12px;
+margin: 30px 0 16px;
+}
+.emotion-dot {
+width: 12px;
+height: 12px;
+border-radius: 50%;
+}
+.emotion-label {
+font-size: 13px;
+font-weight: 500;
+color: var(--cream);
+}
+.emotion-bar {
+height: 4px;
+border-radius: 2px;
+flex: 1;
+opacity: 0.3;
+}
+.mood-img-hero-css {
+width: 100%;
+height: 350px;
+border-radius: 12px;
+margin-bottom: 16px;
+box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+position: relative;
+overflow: hidden;
+}
+.mood-img-hero-css .hero-label {
+position: absolute;
+bottom: 20px;
+left: 24px;
+font-family: 'Cormorant Garamond', serif;
+font-size: 24px;
+color: rgba(255,255,255,0.85);
+text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+.mood-img-hero-css .hero-sub {
+position: absolute;
+bottom: 48px;
+left: 24px;
+font-size: 11px;
+letter-spacing: 2px;
+text-transform: uppercase;
+color: rgba(255,255,255,0.45);
+text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+}
+.mood-panels {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 12px;
+margin: 16px 0 20px;
+}
+.mood-panel {
+height: 140px;
+border-radius: 10px;
+position: relative;
+overflow: hidden;
+box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+}
+.mood-panel .panel-text {
+position: absolute;
+bottom: 8px;
+left: 12px;
+font-size: 11px;
+color: rgba(255,255,255,0.75);
+text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+letter-spacing: 0.5px;
+}
+.canva-btn {
+display: inline-block;
+margin-top: 12px;
+padding: 10px 24px;
+background: rgba(201,168,76,0.15);
+border: 1px solid rgba(201,168,76,0.3);
+border-radius: 8px;
+color: #e8d5a0;
+text-decoration: none;
+font-size: 13px;
+letter-spacing: 1px;
+transition: background 0.3s;
+}
+.canva-btn:hover { background: rgba(201,168,76,0.25); }
+.img-caption {
+font-size: 11px;
+color: rgba(245,240,232,0.35);
+text-align: center;
+margin-top: 6px;
+font-style: italic;
+}
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="cover-label">Lyky Label France &mdash; Mood Board</div>
+<div class="cover-title">ZARLOR LA VY</div>
+<div class="cover-subtitle">Ma&euml;va Fourez</div>
+<div class="cover-line"></div>
+<div class="cover-meta">Clip vid&eacute;o &mdash; Soul-Jazz Cr&eacute;ole R&eacute;unionnais</div>
+<div class="cover-specs">
+<div class="spec-item">
+<div class="spec-value">75</div>
+<div class="spec-label">BPM</div>
+</div>
+<div class="spec-item">
+<div class="spec-value">4:49</div>
+<div class="spec-label">Dur&eacute;e</div>
+</div>
+<div class="spec-item">
+<div class="spec-value">18</div>
+<div class="spec-label">Plans</div>
+</div>
+<div class="spec-item">
+<div class="spec-value">3</div>
+<div class="spec-label">Lieux</div>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-header">
+<div class="section-number">01</div>
+<div class="section-title">D&eacute;coupage Temporel</div>
+<div class="section-subtitle">4 minutes 49 secondes &mdash; 75 BPM &mdash; 361 mesures</div>
+<div class="divider"></div>
+</div>
+<div class="timeline-container">
+<div class="timeline-bar">
+<div class="timeline-act timeline-act-1">ACTE I &mdash; F&Eacute;NWAR</div>
+<div class="timeline-act timeline-act-2">ACTE II &mdash; TRAVERS&Eacute;E</div>
+<div class="timeline-act timeline-act-3">ACTE III &mdash; LIMI&Egrave;RE</div>
+</div>
+<div class="timeline-details">
+<span>0:00</span>
+<span>1:27</span>
+<span>2:55</span>
+<span>4:49</span>
+</div>
+<div class="timeline-info">
+<div class="timeline-card">
+<div class="tc-time">0:00 &mdash; 1:27</div>
+<div class="tc-bpm">Mesures 1 &agrave; 136</div>
+<h4>Acte I &mdash; F&eacute;nwar</h4>
+<p>L&rsquo;obscurit&eacute;. Introduction instrumentale + premier couplet. Tempo ressenti : lent, suspendu. 6 plans. For&ecirc;t de B&eacute;bour-B&eacute;louve &agrave; l&rsquo;aube.</p>
+</div>
+<div class="timeline-card">
+<div class="tc-time">1:27 &mdash; 2:55</div>
+<div class="tc-bpm">Mesures 137 &agrave; 273</div>
+<h4>Acte II &mdash; La Travers&eacute;e</h4>
+<p>Le vide et la qu&ecirc;te. Deuxi&egrave;me couplet + pont. Tempo ressenti : mont&eacute;e progressive. 6 plans. Plaine des Sables au lever du soleil.</p>
+</div>
+<div class="timeline-card">
+<div class="tc-time">2:55 &mdash; 4:49</div>
+<div class="tc-bpm">Mesures 274 &agrave; 361</div>
+<h4>Acte III &mdash; La Limi&egrave;re</h4>
+<p>L&rsquo;acceptation et la lumi&egrave;re. Dernier refrain + outro. Apog&eacute;e &eacute;motionnelle. 6 plans. Cap La Houssaye au coucher du soleil.</p>
+</div>
+</div>
+</div>
+<div style="margin-top:30px">
+<div class="gradient-label">Arc &eacute;motionnel</div>
+<div style="display:flex; align-items:center; gap:16px; margin-bottom:8px">
+<div class="emotion-dot" style="background:#2a3f6b"></div>
+<span class="emotion-label" style="min-width:100px">Intimit&eacute;</span>
+<div class="emotion-bar" style="background:linear-gradient(90deg, #2a3f6b, transparent); width:30%"></div>
+</div>
+<div style="display:flex; align-items:center; gap:16px; margin-bottom:8px">
+<div class="emotion-dot" style="background:#7a4a15"></div>
+<span class="emotion-label" style="min-width:100px">D&eacute;termination</span>
+<div class="emotion-bar" style="background:linear-gradient(90deg, transparent 20%, #7a4a15 50%, transparent); width:55%"></div>
+</div>
+<div style="display:flex; align-items:center; gap:16px; margin-bottom:8px">
+<div class="emotion-dot" style="background:#c9a84c"></div>
+<span class="emotion-label" style="min-width:100px">Lib&eacute;ration</span>
+<div class="emotion-bar" style="background:linear-gradient(90deg, transparent 60%, #c9a84c); width:80%"></div>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-header">
+<div class="section-number">02</div>
+<div class="section-title">Palettes Chromatiques</div>
+<div class="section-subtitle">&Eacute;talonnage progressif de l&rsquo;obscurit&eacute; vers la lumi&egrave;re</div>
+<div class="divider"></div>
+</div>
+<div class="palette-grid">
+<div class="palette-act">
+<div class="palette-header">
+<h3>Acte I &mdash; F&eacute;nwar</h3>
+<p>Froide &bull; D&eacute;satur&eacute;e &bull; Nocturne</p>
+</div>
+<div class="palette-colors">
+<div class="swatch" style="background:#0a0e1a"><span class="hex">#0A0E1A</span></div>
+<div class="swatch" style="background:#152040"><span class="hex">#152040</span></div>
+<div class="swatch" style="background:#1e3055"><span class="hex">#1E3055</span></div>
+<div class="swatch" style="background:#2a4570"><span class="hex">#2A4570</span></div>
+<div class="swatch" style="background:#708fbb"><span class="hex">#708FBB</span></div>
+</div>
+<div class="palette-desc">
+Tons bleu nuit profond, l&eacute;g&egrave;rement argent&eacute;s par le clair de lune. Noirs denses avec des rehauts bleu acier. Peau sous-expos&eacute;e, c&ocirc;t&eacute; sculptural. Temp&eacute;rature couleur : 3800K-4200K.
+</div>
+</div>
+<div class="palette-act">
+<div class="palette-header">
+<h3>Acte II &mdash; Travers&eacute;e</h3>
+<p>Chaude &bull; Terreuse &bull; Min&eacute;rale</p>
+</div>
+<div class="palette-colors">
+<div class="swatch" style="background:#2a1a0a"><span class="hex">#2A1A0A</span></div>
+<div class="swatch" style="background:#5a3818"><span class="hex">#5A3818</span></div>
+<div class="swatch" style="background:#8a5a25"><span class="hex">#8A5A25</span></div>
+<div class="swatch" style="background:#b07830"><span class="hex">#B07830</span></div>
+<div class="swatch" style="background:#d4a050"><span class="hex">#D4A050</span></div>
+</div>
+<div class="palette-desc">
+Ocres, terres brul&eacute;es, ambre volcanique. La lumi&egrave;re rasante du matin cr&eacute;e des ombres longues et chaudes. Hautes lumi&egrave;res orang&eacute;es. Peau dans les tons miel. Temp&eacute;rature : 4800K-5500K.
+</div>
+</div>
+<div class="palette-act">
+<div class="palette-header">
+<h3>Acte III &mdash; Limi&egrave;re</h3>
+<p>Dor&eacute;e &bull; Lumineuse &bull; Transcendante</p>
+</div>
+<div class="palette-colors">
+<div class="swatch" style="background:#8a6520"><span class="hex">#8A6520</span></div>
+<div class="swatch" style="background:#c9a84c"><span class="hex">#C9A84C</span></div>
+<div class="swatch" style="background:#e0c470"><span class="hex">#E0C470</span></div>
+<div class="swatch" style="background:#f0dfa0"><span class="hex">#F0DFA0</span></div>
+<div class="swatch" style="background:#faf3e0"><span class="hex">#FAF3E0</span></div>
+</div>
+<div class="palette-desc">
+Or pur, lumi&egrave;re divine de golden hour. Blanc cr&egrave;me l&eacute;g&egrave;rement dor&eacute;. Lens flares naturels. Peau radieuse, sublim&eacute;e. Halos de lumi&egrave;re. Temp&eacute;rature : 5800K-6500K.
+</div>
+</div>
+</div>
+<div class="gradient-section">
+<div class="gradient-label">Progression chromatique globale du clip</div>
+<div class="gradient-bar"></div>
+<div class="gradient-markers">
+<span>0:00 &mdash; Nuit</span>
+<span>1:27 &mdash; Aube</span>
+<span>2:55 &mdash; Cr&eacute;puscule dor&eacute;</span>
+<span>4:49 &mdash; Fondu au blanc</span>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-header">
+<div class="section-number">03</div>
+<div class="section-title">Textures &amp; Mati&egrave;res</div>
+<div class="section-subtitle">Les &eacute;l&eacute;ments naturels de La R&eacute;union comme langage visuel</div>
+<div class="divider"></div>
+</div>
+<div class="texture-grid">
+<div class="texture-card" style="background: linear-gradient(180deg, #0a1a10, #1a3020);">
+<div>
+<div class="tex-label">Mousse & FougÃ¨res</div>
+<div class="tex-sub">Acte I â BÃ©bour</div>
+</div>
+</div>
+<div class="texture-card" style="background: linear-gradient(180deg, #1a2040, #0a0e1a);">
+<div>
+<div class="tex-label">Brume & Clair de lune</div>
+<div class="tex-sub">Acte I â AtmosphÃ¨re</div>
+</div>
+</div>
+<div class="texture-card" style="background: linear-gradient(180deg, #2a1a0a, #1a1008);">
+<div>
+<div class="tex-label">Ãcorce de Tamarin</div>
+<div class="tex-sub">Acte I â DÃ©tail</div>
+</div>
+</div>
+<div class="texture-card" style="background: linear-gradient(135deg, #3a2510, #6b4420, #8a5525);">
+<div>
+<div class="tex-label">Cendre volcanique</div>
+<div class="tex-sub">Acte II â Sol</div>
+</div>
+</div>
+<div class="texture-card" style="background: linear-gradient(135deg, #5a3818, #8a6030, #a07838);">
+<div>
+<div class="tex-label">Roche basaltique</div>
+<div class="tex-sub">Acte II â Plaine des Sables</div>
+</div>
+</div>
+<div class="texture-card" style="background: linear-gradient(135deg, #b07830, #d4a050, #e8c070);">
+<div>
+<div class="tex-label">PoussiÃ¨re dorÃ©e</div>
+<div class="tex-sub">Acte II â Transition</div>
+</div>
+</div>
+<div class="texture-card" style="background: linear-gradient(180deg, #1a5080, #2080c0, #50a8e0);">
+<div>
+<div class="tex-label">OcÃ©an Indien</div>
+<div class="tex-sub">Acte III â Horizon</div>
+</div>
+</div>
+<div class="texture-card" style="background: linear-gradient(180deg, #a04020, #c06030, #d08040);">
+<div>
+<div class="tex-label">Falaises ocre</div>
+<div class="tex-sub">Acte III â Cap La Houssaye</div>
+</div>
+</div>
+<div class="texture-card" style="background: linear-gradient(180deg, #c9a84c, #e8d090, #faf3e0);">
+<div>
+<div class="tex-label" style="color:rgba(40,30,10,0.8)">LumiÃ¨re divine</div>
+<div class="tex-sub" style="color:rgba(40,30,10,0.5)">Acte III â Golden hour</div>
+</div>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-header">
+<div class="section-number">04</div>
+<div class="section-title">Mood par Acte</div>
+<div class="section-subtitle">Direction artistique d&eacute;taill&eacute;e &mdash; lumi&egrave;re, cadrage, mouvement</div>
+<div class="divider"></div>
+</div>
+<div class="mood-act">
+<div class="mood-act-header">
+<div class="mood-act-num">I</div>
+<div class="mood-act-info">
+<h3>F&eacute;nwar &mdash; L&rsquo;Obscurit&eacute;</h3>
+<p>0:00 &mdash; 1:27 &bull; For&ecirc;t de B&eacute;bour-B&eacute;louve &bull; 6 plans</p>
+</div>
+</div>
+<div class="mood-img-hero-css" style="background: radial-gradient(ellipse at 55% 30%, rgba(70,90,140,0.3), transparent 60%), linear-gradient(180deg, #050810, #0a1225 30%, #101d38 60%, #0d1520 100%);">
+<div class="hero-sub">Ambiance cible</div>
+<div class="hero-label">For&ecirc;t primaire &mdash; Clair de lune &mdash; Brume</div>
+</div>
+<div class="mood-panels">
+<div class="mood-panel" style="background: radial-gradient(circle at 50% 30%, rgba(60,80,120,0.25), transparent), linear-gradient(180deg, #030510, #0a1020, #152040);"><div class="panel-text">Nuit profonde &mdash; Canop&eacute;e</div></div>
+<div class="mood-panel" style="background: radial-gradient(circle at 50% 40%, rgba(90,120,170,0.3), transparent 70%), linear-gradient(135deg, #101830, #1e3055, #2a4570);"><div class="panel-text">Lueur lunaire &mdash; R&eacute;v&eacute;lation</div></div>
+<div class="mood-panel" style="background: linear-gradient(180deg, #0a1520, #101d35, #152840); background-image: repeating-linear-gradient(0deg, transparent, transparent 15px, rgba(50,70,100,0.08) 15px, rgba(50,70,100,0.08) 16px);"><div class="panel-text">Nappes de brume &mdash; Myst&egrave;re</div></div>
+</div>
+<div class="img-caption">R&eacute;f&eacute;rence : for&ecirc;t de B&eacute;bour-B&eacute;louve &agrave; l&rsquo;aube, avant le lever du soleil</div>
+<div style="text-align:center"><a href="https://www.canva.com/d/dvlUXWhhey8Shd7" target="_blank" class="canva-btn">Voir le mood board Canva &mdash; Acte I</a></div>
+<div class="mood-grid">
+<div class="mood-card dark">
+<h4>Lumi&egrave;re</h4>
+<div class="card-tag">Direction photo</div>
+<p>100% lumi&egrave;re naturelle pr&eacute;-aube. Source unique : la lune filtrant &agrave; travers la canop&eacute;e. Sous-exposition volontaire &agrave; -1.5 EV. Laisser les noirs &ecirc;tre noirs. Le visage de Ma&euml;va n&rsquo;est r&eacute;v&eacute;l&eacute; que par fragments, sculpt&eacute; par la lueur lunaire. Pas de r&eacute;flecteur.</p>
+</div>
+<div class="mood-card dark">
+<h4>Cadrage &amp; Mouvement</h4>
+<div class="card-tag">Cam&eacute;ra</div>
+<p>Plans fixes ou travellings ultra-lents (gimbal r&eacute;gl&eacute; au minimum). Pr&eacute;dominance de plans larges &mdash; Ma&euml;va petite dans l&rsquo;immensit&eacute; de la for&ecirc;t. Le gros plan visage arrive en dernier, comme une r&eacute;v&eacute;lation. Ouverture f/1.4 pour un bokeh tr&egrave;s marqu&eacute; sur les plans rapproch&eacute;s.</p>
+</div>
+<div class="mood-card dark">
+<h4>Son &amp; Ambiance</h4>
+<div class="card-tag">Design sonore</div>
+<p>Bruissement de foug&egrave;res. Gouttelettes de ros&eacute;e. Souffle de vent lointain dans les arbres. Cris d&rsquo;oiseaux nocturnes (p&eacute;trel de Barau). Sons captÃ©s au smartphone sur place &mdash; mix&eacute;s tr&egrave;s bas sous la musique (-18dB).</p>
+</div>
+<div class="mood-card dark">
+<h4>&Eacute;motion vis&eacute;e</h4>
+<div class="card-tag">Jeu / Performance</div>
+<p>Intimit&eacute;, vuln&eacute;rabilit&eacute;, poids du pass&eacute;. Ma&euml;va ne joue pas la tristesse &mdash; elle porte le silence. Les yeux ferm&eacute;s puis qui s&rsquo;ouvrent lentement. L&egrave;vres qui murmurent plus qu&rsquo;elles ne chantent. Gestes rares : une main sur la terre, les yeux vers le ciel.</p>
+</div>
+</div>
+</div>
+<div class="mood-act">
+<div class="mood-act-header">
+<div class="mood-act-num">II</div>
+<div class="mood-act-info">
+<h3>La Travers&eacute;e &mdash; Le Vide &amp; la Qu&ecirc;te</h3>
+<p>1:27 &mdash; 2:55 &bull; Plaine des Sables &bull; 6 plans</p>
+</div>
+</div>
+<div class="mood-img-hero-css" style="background: radial-gradient(ellipse at 75% 35%, rgba(220,160,60,0.25), transparent 50%), linear-gradient(180deg, #1a1008 0%, #3a2210 30%, #6b4420 55%, #8a5a25 75%, #a07838 100%);">
+<div class="hero-sub">Ambiance cible</div>
+<div class="hero-label">D&eacute;sert volcanique &mdash; Lever du soleil &mdash; Immensit&eacute;</div>
+</div>
+<div class="mood-panels">
+<div class="mood-panel" style="background: linear-gradient(180deg, #2a1a0a, #4a3018, #6b4520);"><div class="panel-text">Cendre volcanique &mdash; Sol</div></div>
+<div class="mood-panel" style="background: radial-gradient(circle at 70% 30%, rgba(210,160,60,0.3), transparent 60%), linear-gradient(135deg, #5a3818, #8a6030, #b08838);"><div class="panel-text">Lumi&egrave;re naissante &mdash; Aube</div></div>
+<div class="mood-panel" style="background: radial-gradient(circle at 50% 50%, rgba(100,65,25,0.5), transparent), linear-gradient(180deg, #352010, #503215, #3a2210);"><div class="panel-text">Roche basaltique &mdash; Texture</div></div>
+</div>
+<div class="img-caption">R&eacute;f&eacute;rence : Plaine des Sables au lever du soleil, paysage lunaire</div>
+<div style="text-align:center"><a href="https://www.canva.com/d/wJAM9CQCnI3PzxM" target="_blank" class="canva-btn">Voir le mood board Canva &mdash; Acte II</a></div>
+<div class="mood-grid">
+<div class="mood-card warm">
+<h4>Lumi&egrave;re</h4>
+<div class="card-tag">Direction photo</div>
+<p>Lever du soleil rasant sur le paysage volcanique. Lumi&egrave;re lat&eacute;rale qui cr&eacute;e des ombres immenses et sculpte le relief de la Plaine. Temp&eacute;rature chaude naturelle. Flares optiques bienvenus quand le soleil touche l&rsquo;objectif &mdash; ne pas les &eacute;viter, les int&eacute;grer.</p>
+</div>
+<div class="mood-card warm">
+<h4>Cadrage &amp; Mouvement</h4>
+<div class="card-tag">Cam&eacute;ra</div>
+<p>Alternance plans drone ultra-larges (montrer le vide) et plans moyens au gimbal (Ma&euml;va qui marche). Introduction du regard cam&eacute;ra au plan 10 &mdash; rupture volontaire de la 4e paroi. Le mouvement de cam&eacute;ra s&rsquo;acc&eacute;l&egrave;re l&eacute;g&egrave;rement par rapport &agrave; l&rsquo;Acte I.</p>
+</div>
+<div class="mood-card warm">
+<h4>Son &amp; Ambiance</h4>
+<div class="card-tag">Design sonore</div>
+<p>Vent volcanique constant &mdash; un souffle profond et sourd qui &eacute;voque le vide. Crissement des pas sur la cendre. Silence pesant quand le vent tombe. Absence totale de vie animale &mdash; renforce le sentiment de solitude absolue.</p>
+</div>
+<div class="mood-card warm">
+<h4>&Eacute;motion vis&eacute;e</h4>
+<div class="card-tag">Jeu / Performance</div>
+<p>D&eacute;termination qui na&icirc;t. Ma&euml;va ne subit plus &mdash; elle avance. Le corps se redresse. Le regard se durcit puis s&rsquo;adoucit (plan 10 face cam&eacute;ra). Geste cl&eacute; : la cendre qui coule entre les doigts = l&acirc;cher-prise. Le sourire imperceptible du plan 12 amorce la transition.</p>
+</div>
+</div>
+</div>
+<div class="mood-act">
+<div class="mood-act-header">
+<div class="mood-act-num">III</div>
+<div class="mood-act-info">
+<h3>La Limi&egrave;re &mdash; Acceptation &amp; Transcendance</h3>
+<p>2:55 &mdash; 4:49 &bull; Cap La Houssaye &bull; 6 plans</p>
+</div>
+</div>
+<div class="mood-img-hero-css" style="background: radial-gradient(ellipse at 65% 35%, rgba(250,240,200,0.3), transparent 50%), linear-gradient(180deg, #6a4d18 0%, #a07830 25%, #c9a84c 45%, #e0c470 65%, #e8d8a0 85%, #f5efe0 100%);">
+<div class="hero-sub">Ambiance cible</div>
+<div class="hero-label" style="color:rgba(40,30,10,0.85)">Golden hour &mdash; Oc&eacute;an &mdash; Lumi&egrave;re divine</div>
+</div>
+<div class="mood-panels">
+<div class="mood-panel" style="background: radial-gradient(circle at 50% 40%, rgba(250,230,170,0.4), transparent 70%), linear-gradient(135deg, #a07830, #c9a84c, #e0c470);"><div class="panel-text" style="color:rgba(40,30,10,0.7)">Golden hour &mdash; Halo divin</div></div>
+<div class="mood-panel" style="background: linear-gradient(180deg, #905828, #b07030, #c08038, #a06025);"><div class="panel-text">Falaises ocre &mdash; Cap La Houssaye</div></div>
+<div class="mood-panel" style="background: radial-gradient(circle at 50% 30%, rgba(255,250,230,0.5), transparent 70%), linear-gradient(180deg, #d4b86a, #e8d5a0, #f5efe0, #faf8f0);"><div class="panel-text" style="color:rgba(40,30,10,0.6)">Fondu au blanc &mdash; Transcendance</div></div>
+</div>
+<div class="img-caption">R&eacute;f&eacute;rence : Cap La Houssaye au coucher du soleil, golden hour</div>
+<div style="text-align:center"><a href="https://www.canva.com/d/EQjBjskZbhxD6aQ" target="_blank" class="canva-btn">Voir le mood board Canva &mdash; Acte III</a></div>
+<div class="mood-grid">
+<div class="mood-card golden">
+<h4>Lumi&egrave;re</h4>
+<div class="card-tag">Direction photo</div>
+<p>Golden hour pure &mdash; soleil &agrave; 15&deg; au-dessus de l&rsquo;horizon. Lumi&egrave;re dor&eacute;e, chaude, enveloppante. Sur-exposition l&eacute;g&egrave;re +0.5 EV pour un rendu a&eacute;rien. La robe blanche attrape et diffuse la lumi&egrave;re. Halos naturels. Pour le plan final, laisser le soleil brÃ»ler l&rsquo;image jusqu&rsquo;au blanc total.</p>
+</div>
+<div class="mood-card golden">
+<h4>Cadrage &amp; Mouvement</h4>
+<div class="card-tag">Cam&eacute;ra</div>
+<p>Le plan 17 est le moment cl&eacute; : travelling circulaire lent &agrave; 360&deg; autour de Ma&euml;va pendant le dernier refrain (r&eacute;alisable au gimbal en marchant autour d&rsquo;elle). Le drone pour le plan final s&rsquo;&eacute;l&egrave;ve lentement en vertical pur, transformant Ma&euml;va en point blanc lumineux sur l&rsquo;oc&eacute;an dor&eacute;.</p>
+</div>
+<div class="mood-card golden">
+<h4>Son &amp; Ambiance</h4>
+<div class="card-tag">Design sonore</div>
+<p>Vagues sur la roche en contrebas &mdash; rythme lent qui &eacute;pouse le 75 BPM. Chants d&rsquo;oiseaux marins lointains. Vent l&eacute;ger dans la robe. Vers la fin, le design sonore s&rsquo;efface progressivement pour ne laisser que la musique, puis le silence du fondu blanc.</p>
+</div>
+<div class="mood-card golden">
+<h4>&Eacute;motion vis&eacute;e</h4>
+<div class="card-tag">Jeu / Performance</div>
+<p>Lib&eacute;ration totale. Le moment de la cravate est jou&eacute; avec tendresse &mdash; ce n&rsquo;est pas un geste de d&eacute;fi, c&rsquo;est un geste d&rsquo;amour envers soi. Sourire plein. Bras ouverts face &agrave; l&rsquo;horizon. Ma&euml;va chante les yeux ferm&eacute;s dans le travelling circulaire. Immobilit&eacute; souveraine sur le plan final. &laquo; Zarlor mon vy. &raquo;</p>
+</div>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-header">
+<div class="section-number">05</div>
+<div class="section-title">Conducteur &mdash; Shot List</div>
+<div class="section-subtitle">18 plans synchronis&eacute;s aux paroles &mdash; 75 BPM / 4:49</div>
+<div class="divider"></div>
+</div>
+<table class="shot-table">
+<thead>
+<tr>
+<th>#</th>
+<th>Timecode</th>
+<th>Type</th>
+<th>Cadrage</th>
+<th>Description</th>
+<th>Paroles</th>
+</tr>
+</thead>
+<tbody>
+<tr><td colspan="6" style="padding:20px 16px 8px; color:var(--gold); font-size:11px; letter-spacing:3px; text-transform:uppercase; border:none; opacity:0.5;">Acte I &mdash; F&eacute;nwar &mdash; For&ecirc;t B&eacute;bour</td></tr>
+<tr>
+<td class="plan-num">01</td>
+<td class="tc">0:00&ndash;0:16</td>
+<td><span class="type type-fixe">Fixe</span></td>
+<td>Plan large</td>
+<td>Noir. Souffle. Lueur bleu&acirc;tre perce la canop&eacute;e. Silhouette immobile entre les arbres.</td>
+<td style="font-style:italic; opacity:0.5">(intro instrumentale)</td>
+</tr>
+<tr>
+<td class="plan-num">02</td>
+<td class="tc">0:16&ndash;0:35</td>
+<td><span class="type type-travel">Travelling</span></td>
+<td>Plan moyen</td>
+<td>Avance lente vers Ma&euml;va assise au pied du tamarin. Robe sombre, yeux ferm&eacute;s. L&egrave;vres murmurent.</td>
+<td style="font-style:italic; opacity:0.5">&laquo; Sorte dann f&eacute;nwar &raquo;</td>
+</tr>
+<tr>
+<td class="plan-num">03</td>
+<td class="tc">0:35&ndash;0:50</td>
+<td><span class="type type-gros">Gros plan</span></td>
+<td>Visage</td>
+<td>Clair de lune sur son visage. Larme immobile. Les yeux s&rsquo;ouvrent lentement.</td>
+<td style="font-style:italic; opacity:0.5">&laquo; La line y &eacute;klersi mon k&egrave;r / Li pez la kol&egrave;r &raquo;</td>
+</tr>
+<tr>
+<td class="plan-num">04</td>
+<td class="tc">0:50&ndash;1:05</td>
+<td><span class="type type-drone">Drone</span></td>
+<td>Vue a&eacute;rienne basse</td>
+<td>For&ecirc;t dans la brume. Ma&euml;va marche pieds nus sur la terre rouge. Sans direction.</td>
+<td style="font-style:italic; opacity:0.5">&laquo; Tou s&egrave;l dann tourman la vy &raquo;</td>
+</tr>
+<tr>
+<td class="plan-num">05</td>
+<td class="tc">1:05&ndash;1:18</td>
+<td><span class="type type-gros">Gros plan</span></td>
+<td>Mains / pieds</td>
+<td>Vent dans les cheveux. Mains regard&eacute;es. Insert pieds dans la terre mouill&eacute;e.</td>
+<td style="font-style:italic; opacity:0.5">&laquo; A gard gal&eacute; la sy mon py&eacute; d&rsquo;k&egrave;r &raquo;</td>
+</tr>
+<tr>
+<td class="plan-num">06</td>
+<td class="tc">1:18&ndash;1:27</td>
+<td><span class="type type-fixe">Fixe</span></td>
+<td>Plan large dos</td>
+<td>Ma&euml;va de dos face au rideau de brume. H&eacute;site. Fait un pas en avant. Image se fige.</td>
+<td style="font-style:italic; opacity:0.5">&laquo; Bato y chavir &raquo;</td>
+</tr>
+<tr><td colspan="6" style="padding:20px 16px 8px; color:var(--gold); font-size:11px; letter-spacing:3px; text-transform:uppercase; border:none; opacity:0.5;">Acte II &mdash; Travers&eacute;e &mdash; Plaine des Sables</td></tr>
+<tr>
+<td class="plan-num">07</td>
+<td class="tc">1:27&ndash;1:45</td>
+<td><span class="type type-drone">Drone</span></td>
+<td>Plan tr&egrave;s large</td>
+<td>Vue a&eacute;rienne Plaine des Sables au lever du soleil. Paysage martien. Ma&euml;va = point minuscule.</td>
+<td style="font-style:italic; opacity:0.5">&laquo; Mon k&egrave;r y ser kom gony vide &raquo;</td>
+</tr>
+<tr>
+<td class="plan-num">08</td>
+<td class="tc">1:45&ndash;2:02</td>
+<td><span class="type type-moyen">Moyen</span></td>
+<td>Profil</td>
+<td>Ma&euml;va marche sur la terre volcanique. D&eacute;termination na&icirc;ssante. Regard vers l&rsquo;horizon.</td>
+<td style="font-style:italic; opacity:0.5">&laquo; Kel kot&eacute; fo al&eacute; po mwin war ply kl&egrave;r &raquo;</td>
+</tr>
+<tr>
+<td class="plan-num">09</td>
+<td class="tc">2:02&ndash;2:15</td>
+<td><span class="type type-gros">Gros plan</span></td>
+<td>Mains</td>
+<td>Cendre volcanique ramas&eacute;e, coule entre les doigts. Poussi&egrave;re s&rsquo;envole dans la lumi&egrave;re dor&eacute;e.</td>
+<td style="font-style:italic; opacity:0.5">(l&acirc;cher-prise)</td>
+</tr>
+<tr>
+<td class="plan-num">10</td>
+<td class="tc">2:15&ndash;2:30</td>
+<td><span class="type type-moyen">Am&eacute;ricain</span></td>
+<td>Face cam&eacute;ra</td>
+<td>Regard droit dans l&rsquo;objectif. Vuln&eacute;rable. Premi&egrave;re rupture de la 4e paroi.</td>
+<td style="font-style:italic; opacity:0.5">&laquo; Somanke / Y mank a mwin in pens&eacute; pou l&eacute;v&eacute; &raquo;</td>
+</tr>
+<tr>
+<td class="plan-num">11</td>
+<td class="tc">2:30&ndash;2:42</td>
+<td><span class="type type-fixe">Fixe</span></td>
+<td>Contre-jour</td>
+<td>Silhouette de Ma&euml;va face au soleil levant. Lumi&egrave;re dor&eacute;e l&rsquo;entoure sans l&rsquo;atteindre.</td>
+<td style="font-style:italic; opacity:0.5">&laquo; Mi v&eacute; war plis dovan &raquo;</td>
+</tr>
+<tr>
+<td class="plan-num">12</td>
+<td class="tc">2:42&ndash;2:55</td>
+<td><span class="type type-travel">Travelling</span></td>
+<td>Arri&egrave;re lent</td>
+<td>Cam&eacute;ra recule. Ma&euml;va immobile. Paysage se d&eacute;ploie. Ferme les yeux. Sourire imperceptible.</td>
+<td style="font-style:italic; opacity:0.5">(transition vers la lumi&egrave;re)</td>
+</tr>
+<tr><td colspan="6" style="padding:20px 16px 8px; color:var(--gold); font-size:11px; letter-spacing:3px; text-transform:uppercase; border:none; opacity:0.5;">Acte III &mdash; Limi&egrave;re &mdash; Cap La Houssaye</td></tr>
+<tr>
+<td class="plan-num">13</td>
+<td class="tc">2:55&ndash;3:12</td>
+<td><span class="type type-drone">Drone</span></td>
+<td>Plan large</td>
+<td>Falaises rouges, golden hour. Ma&euml;va en haut de la falaise face &agrave; la mer. Robe blanche.</td>
+<td style="font-style:italic; opacity:0.5">&laquo; Pou f&eacute; la p&eacute; ek mon pas&eacute; &raquo;</td>
+</tr>
+<tr>
+<td class="plan-num">14</td>
+<td class="tc">3:12&ndash;3:35</td>
+<td><span class="type type-moyen">Moyen</span></td>
+<td>Plan moyen</td>
+<td>Sort la cravate. La regarde avec tendresse. La noue par-dessus la robe blanche. Geste souverain.</td>
+<td style="font-style:italic; opacity:0.5">&laquo; Akept&eacute; set mi l&eacute; &raquo;</td>
+</tr>
+<tr>
+<td class="plan-num">15</td>
+<td class="tc">3:35&ndash;3:52</td>
+<td><span class="type type-gros">Gros plan</span></td>
+<td>Visage golden</td>
+<td>Lumi&egrave;re dor&eacute;e baigne le visage. Sourire plein. Yeux qui brillent. La paix.</td>
+<td style="font-style:italic; opacity:0.5">&laquo; Zarlor la vy &raquo;</td>
+</tr>
+<tr>
+<td class="plan-num">16</td>
+<td class="tc">3:52&ndash;4:10</td>
+<td><span class="type type-fixe">Fixe</span></td>
+<td>Plan large face mer</td>
+<td>Robe blanche + cravate. Bras ouverts face au coucher de soleil. Le vent soul&egrave;ve la robe.</td>
+<td style="font-style:italic; opacity:0.5">&laquo; Zalor mon vy &raquo;</td>
+</tr>
+<tr>
+<td class="plan-num">17</td>
+<td class="tc">4:10&ndash;4:35</td>
+<td><span class="type type-travel">360&deg;</span></td>
+<td>Circulaire lent</td>
+<td>PLAN SIGNATURE. Travelling circulaire autour de Ma&euml;va. Oc&eacute;an, falaise, ciel embras&eacute;. Chante yeux ferm&eacute;s.</td>
+<td style="font-style:italic; opacity:0.5">(dernier refrain)</td>
+</tr>
+<tr>
+<td class="plan-num">18</td>
+<td class="tc">4:35&ndash;4:49</td>
+<td><span class="type type-drone">Drone</span></td>
+<td>&Eacute;l&eacute;vation verticale</td>
+<td>La cam&eacute;ra s&rsquo;&eacute;l&egrave;ve. Silhouette blanche + cravate sur oc&eacute;an dor&eacute;. Soleil touche l&rsquo;horizon. Fondu au blanc.</td>
+<td style="font-style:italic; opacity:0.5">(outro &mdash; fondu blanc)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="section">
+<div class="section-header">
+<div class="section-number">06</div>
+<div class="section-title">Direction Costume</div>
+<div class="section-subtitle">Deux tenues, une transformation</div>
+<div class="divider"></div>
+</div>
+<div class="wardrobe-grid">
+<div class="wardrobe-item">
+<div class="wardrobe-swatch" style="background: linear-gradient(135deg, #0a0e1a, #1a1a2e, #0e0e18);">
+<div class="label-overlay">Actes I &amp; II</div>
+</div>
+<div class="wardrobe-desc">
+<h4>Robe longue sombre</h4>
+<p>Robe fluide noir profond ou bleu nuit, mati&egrave;re l&eacute;g&egrave;re qui r&eacute;agit au vent (mousseline, cr&ecirc;pe de soie). Pas de bijoux. Pieds nus. L&rsquo;id&eacute;e : se fondre dans l&rsquo;obscurit&eacute; et la terre. Cheveux d&eacute;tach&eacute;s, naturels. Maquillage minimaliste, peau nue.</p>
+</div>
+</div>
+<div class="wardrobe-item">
+<div class="wardrobe-swatch" style="background: linear-gradient(135deg, #e8dcc0, #f5f0e0, #faf5ea);">
+<div class="label-overlay" style="color:rgba(40,30,10,0.6)">Acte III</div>
+</div>
+<div class="wardrobe-desc">
+<h4>Robe blanche + Cravate</h4>
+<p>Robe longue fluide blanc cr&egrave;me ou ivoire, m&ecirc;me fluidit&eacute; que la robe sombre. La cravate : noire ou bleu marine tr&egrave;s fonc&eacute;, &eacute;l&eacute;gante mais pas business. Nou&eacute;e librement, pas serr&eacute;e. Pieds toujours nus. Cheveux d&eacute;tach&eacute;s mais peut-&ecirc;tre l&eacute;g&egrave;rement diff&eacute;rents (vent les soul&egrave;ve). La transformation est vestimentaire mais pas artificielle.</p>
+</div>
+</div>
+</div>
+<div style="background:rgba(201,168,76,0.08); border:1px solid rgba(201,168,76,0.15); border-radius:10px; padding:24px; margin-top:30px;">
+<h4 style="font-family:'Cormorant Garamond',serif; font-size:20px; color:var(--gold-light); margin-bottom:10px;">La Cravate &mdash; Note de mise en sc&egrave;ne</h4>
+<p style="font-size:13px; color:rgba(245,240,232,0.6); line-height:1.7;">La cravate ne doit pas appara&icirc;tre de nulle part. Au plan 14, Ma&euml;va la sort de la poche de sa robe ou la tenait dans sa main ferm&eacute;e &mdash; on comprend qu&rsquo;elle l&rsquo;avait avec elle depuis le d&eacute;but, m&ecirc;me dans l&rsquo;obscurit&eacute;. C&rsquo;est son talisman. Le geste de la nouer doit durer environ 12 secondes &agrave; l&rsquo;&eacute;cran, pos&eacute; et d&eacute;lib&eacute;r&eacute;. Elle se regarde (regard vers le bas vers la cravate) puis rel&egrave;ve la t&ecirc;te vers l&rsquo;horizon &mdash; c&rsquo;est l&agrave; que le sourire arrive.</p>
+</div>
+</div>
+<div class="section">
+<div class="section-header">
+<div class="section-number">07</div>
+<div class="section-title">R&eacute;f&eacute;rences Visuelles</div>
+<div class="section-subtitle">Inspirations cin&eacute;matographiques &mdash; &agrave; montrer au r&eacute;alisateur</div>
+<div class="divider"></div>
+</div>
+<div class="ref-grid">
+<div class="ref-card">
+<h4>&laquo; Lemonade &raquo; &mdash; Beyonc&eacute;</h4>
+<div class="ref-type">Clip / Film visuel</div>
+<p>La fa&ccedil;on dont les paysages naturels deviennent des miroirs de l&rsquo;&eacute;tat int&eacute;rieur. L&rsquo;utilisation de la lumi&egrave;re naturelle comme outil narratif. La puissance d&rsquo;une femme seule face &agrave; la nature. Le rythme lent et contemplatif des plans.</p>
+</div>
+<div class="ref-card">
+<h4>&laquo; The Tree of Life &raquo; &mdash; Terrence Malick</h4>
+<div class="ref-type">Cin&eacute;ma</div>
+<p>La golden hour comme signature visuelle. Les travellings &agrave; main fluides. Les plans de nature grandiose qui &eacute;crasent l&rsquo;humain. Le montage contemplatif o&ugrave; chaque image respire. La peau film&eacute;e en lumi&egrave;re dor&eacute;e.</p>
+</div>
+<div class="ref-card">
+<h4>&laquo; Solange &mdash; Cranes in the Sky &raquo;</h4>
+<div class="ref-type">Clip</div>
+<p>Esth&eacute;tique &eacute;pur&eacute;e, palette chromatique ma&icirc;tris&eacute;e. Une femme noire film&eacute;e comme une &oelig;uvre d&rsquo;art. Le v&ecirc;tement comme prolongement de l&rsquo;&eacute;motion. La danse du tissu dans le vent. La solitude po&eacute;tique.</p>
+</div>
+<div class="ref-card">
+<h4>&laquo; Planet Earth II &raquo; &mdash; BBC</h4>
+<div class="ref-type">Documentaire / Drone</div>
+<p>Pour les plans drone : la fa&ccedil;on dont le documentaire filme les paysages volcaniques et les for&ecirc;ts tropicales. L&rsquo;&eacute;chelle, le mouvement lent, la r&eacute;v&eacute;lation progressive. Inspirer les plans 4, 7 et 13.</p>
+</div>
+<div class="ref-card">
+<h4>&laquo; Nina Simone &mdash; Feeling Good &raquo; (live)</h4>
+<div class="ref-type">Performance</div>
+<p>Pour le jeu de Ma&euml;va : les yeux ferm&eacute;s, l&rsquo;habitation totale du texte, la d&eacute;livrance physique de l&rsquo;&eacute;motion. Le minimalisme gestuel. Moins on en fait, plus c&rsquo;est puissant. Inspirer le plan 17 (travelling circulaire dernier refrain).</p>
+</div>
+<div class="ref-card">
+<h4>&laquo; H&eacute;ro&iuml;nes &raquo; &mdash; R&eacute;union 1&egrave;re</h4>
+<div class="ref-type">R&eacute;gional</div>
+<p>Ancrage r&eacute;unionnais. La fa&ccedil;on de filmer l&rsquo;&icirc;le comme un personnage &agrave; part enti&egrave;re. La terre rouge, la brume des cirques, la lumi&egrave;re de l&rsquo;oc&eacute;an Indien. L&rsquo;identit&eacute; cr&eacute;ole port&eacute;e avec fiert&eacute; et &eacute;l&eacute;gance.</p>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-header">
+<div class="section-number">08</div>
+<div class="section-title">Direction Technique</div>
+<div class="section-subtitle">R&eacute;glages cam&eacute;ra optimis&eacute;s pour chaque acte</div>
+<div class="divider"></div>
+</div>
+<div class="camera-grid">
+<div class="cam-card">
+<div class="cam-icon">&#x1F3A5;</div>
+<h5>Cam&eacute;ra</h5>
+<p>Hybride full-frame<br>S-Log3 ou V-Log<br>4K 24fps<br>(rendu cin&eacute;ma)</p>
+</div>
+<div class="cam-card">
+<div class="cam-icon">&#x1F50D;</div>
+<h5>Optiques</h5>
+<p>50mm f/1.4 (portraits)<br>24mm f/1.8 (larges)<br>85mm f/1.8 (gros plans)<br>Ouvrir au max</p>
+</div>
+<div class="cam-card">
+<div class="cam-icon">&#x1F681;</div>
+<h5>Drone</h5>
+<p>DJI Mini 4 Pro<br>&lt;249g (pas de d&eacute;cla)<br>4K 30fps<br>D-Cinelike</p>
+</div>
+<div class="cam-card">
+<div class="cam-icon">&#x1F4F1;</div>
+<h5>Stabilisation</h5>
+<p>DJI RS3 Mini<br>Mode suivi lent<br>Pan follow uniquement<br>Fluidit&eacute; 75 BPM</p>
+</div>
+</div>
+<div style="margin-top:40px;">
+<h3 style="font-family:'Cormorant Garamond',serif; font-size:24px; color:var(--cream); margin-bottom:20px;">R&eacute;glages par acte</h3>
+<table class="shot-table">
+<thead>
+<tr>
+<th>Param&egrave;tre</th>
+<th>Acte I &mdash; F&eacute;nwar</th>
+<th>Acte II &mdash; Travers&eacute;e</th>
+<th>Acte III &mdash; Limi&egrave;re</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="color:var(--gold-light)">ISO</td>
+<td>3200&ndash;6400</td>
+<td>400&ndash;800</td>
+<td>100&ndash;400</td>
+</tr>
+<tr>
+<td style="color:var(--gold-light)">Ouverture</td>
+<td>f/1.4&ndash;f/2</td>
+<td>f/2.8&ndash;f/4</td>
+<td>f/1.8&ndash;f/2.8</td>
+</tr>
+<tr>
+<td style="color:var(--gold-light)">Exposition</td>
+<td>&minus;1.5 EV</td>
+<td>0 EV</td>
+<td>+0.5 EV</td>
+</tr>
+<tr>
+<td style="color:var(--gold-light)">Temp&eacute;rature</td>
+<td>3800K&ndash;4200K</td>
+<td>4800K&ndash;5500K</td>
+<td>5800K&ndash;6500K</td>
+</tr>
+<tr>
+<td style="color:var(--gold-light)">Vitesse plans</td>
+<td>8&ndash;14 sec/plan</td>
+<td>8&ndash;12 sec/plan</td>
+<td>10&ndash;25 sec/plan</td>
+</tr>
+<tr>
+<td style="color:var(--gold-light)">Shutter</td>
+<td>1/50 (motion blur)</td>
+<td>1/50</td>
+<td>1/50 (+ND si besoin)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="section">
+<div class="section-header">
+<div class="section-number">09</div>
+<div class="section-title">Post-Production</div>
+<div class="section-subtitle">&Eacute;talonnage, montage, design sonore</div>
+<div class="divider"></div>
+</div>
+<div class="postprod-cards">
+<div class="pp-card" style="background:rgba(10,22,40,0.4)">
+<div class="pp-gradient" style="background:linear-gradient(90deg, #0a0e1a, #152040, #2a4570)"></div>
+<h4>&Eacute;talonnage Acte I</h4>
+<p>D&eacute;saturation &agrave; &minus;30%. Courbe bleut&eacute;e dans les ombres. Noirs &eacute;cras&eacute;s volontairement. L&eacute;ger grain film (ISO 3200+). Hautes lumi&egrave;res argent&eacute;es. R&eacute;f&eacute;rence : rendu Kodak Vision3 500T (pellicule tungst&egrave;ne).</p>
+</div>
+<div class="pp-card" style="background:rgba(61,37,16,0.3)">
+<div class="pp-gradient" style="background:linear-gradient(90deg, #3d2510, #6b4420, #a07838)"></div>
+<h4>&Eacute;talonnage Acte II</h4>
+<p>Tons ocre-ambre dominants. Ombres chaudes (&agrave; l&rsquo;oppos&eacute; de l&rsquo;Acte I). Saturation l&eacute;g&egrave;rement pouss&eacute;e sur les oranges (+15%). Peau dans les tons miel. R&eacute;f&eacute;rence : rendu Kodak Ektachrome (diapositive chaude).</p>
+</div>
+<div class="pp-card" style="background:rgba(201,168,76,0.08)">
+<div class="pp-gradient" style="background:linear-gradient(90deg, #8a6520, #c9a84c, #faf3e0)"></div>
+<h4>&Eacute;talonnage Acte III</h4>
+<p>Or pur. Hautes lumi&egrave;res blooming (l&eacute;ger d&eacute;bord de lumi&egrave;re). Halation douce. Saturation pleine sur les dor&eacute;s. Fondu final : d&eacute;saturation progressive vers le blanc. R&eacute;f&eacute;rence : golden hour Malick / &laquo; Days of Heaven &raquo;.</p>
+</div>
+</div>
+<div style="margin-top:40px; display:grid; grid-template-columns:1fr 1fr; gap:24px">
+<div class="pp-card" style="background:rgba(255,255,255,0.02)">
+<h4>Montage</h4>
+<p>Rythme cal&eacute; sur le 75 BPM : chaque cut tombe sur un temps fort ou un demi-temps. Plans longs (8 &agrave; 25 secondes). Transitions entre actes : fondus encha&icirc;n&eacute;s de 2 secondes. Pas de jump cuts. Pas d&rsquo;effets sp&eacute;ciaux. Le dernier plan (drone &eacute;l&eacute;vation) dure 14 secondes sans coupe &mdash; on laisse respirer.</p>
+</div>
+<div class="pp-card" style="background:rgba(255,255,255,0.02)">
+<h4>Design sonore</h4>
+<p>Mix trois couches : musique studio (dominante), ambiances terrain (subtiles, &minus;18dB), et silence (outil de tension). Acte I : bruissements de for&ecirc;t nocturne. Acte II : vent volcanique sourd. Acte III : vagues lentes calÃ©es au BPM. Le fondu blanc final = fade out musical + dernier souffle de vent.</p>
+</div>
+</div>
+</div>
+<div class="footer">
+<div class="cover-line"></div>
+<p style="margin-bottom:8px">LYKY LABEL FRANCE &mdash; ZARLOR LA VY &mdash; MA&Euml;VA FOUREZ</p>
+<p>Mood Board &mdash; Mars 2026 &mdash; Confidentiel</p>
+</div>
+</body>
+</html>
